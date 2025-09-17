@@ -1,0 +1,17 @@
+{
+  "name": "holamundo",
+  "version": "0.0.1",
+  "description": "Hola mundo en Javascript para Backend",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "hola",
+    "mundo",
+    "primeros",
+    "pasos"
+  ],
+  "author": "lerner",
+  "license": "ISC"
+}
